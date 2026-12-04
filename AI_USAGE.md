@@ -29,5 +29,8 @@
 
 ## 24.11.2026 · Lab 04, Tasks 4-7: Pair Work 
 
-The AI use of Tasks 2 to 7 is logged in our pair's repository: [co2-pipeline/AI_USAGE.md](https://github.com/HafssaZainou/co2-pipeline/blob/main/AI_USAGE.md)
+- The AI use of Tasks 2 to 7 is logged in our pair's repository: [co2-pipeline/AI_USAGE.md](https://github.com/HafssaZainou/co2-pipeline/blob/main/AI_USAGE.md)
 
+## 27-11-2026 · Lab 04, Task 8 
+
+- Claude (Opus 5.5) drafted the sentences of labs/04/README.md from my experiences in the lab; I checked that every example happened as described.
