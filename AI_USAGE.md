@@ -34,3 +34,12 @@
 ## 27-11-2026 · Lab 04, Task 8 
 
 - Claude (Opus 5.5) drafted the sentences of labs/04/README.md from my experiences in the lab; I checked that every example happened as described.
+
+## 04-12-2026 · Lab 05, Part A: NHL scraper
+
+- **Tool und Modell:** Claude (Anthropic), Claude Opus 5.5, as a tutor
+- **Prompt:** Step-by-step guidance for Tasks 1–5; code outlines with a comment on each line.
+- **Übernommen:** The structure of `fetch`, `get_page`, the loop, `parse_page` and the checks.
+- **Geändert:** I filled in the selectors and URL patterns that I had found myself in DevTools, typed all code myself and fixed my own errors (wrong selector, `crawl-delay` instead of `crawl_delay`).
+- **Abgelehnt:** –
+- **Geprüft:** robots.txt and the FAQ myself, two runs (second run: 0 downloads), all `assert` checks, read_html against the CSV, three random rows against the browser.
