@@ -10,9 +10,8 @@ In diesem Repository sammle ich meine Lösungen zu den Labs im Kurs Data Integra
 | Lab | Thema | Ordner |
 |----:|-------|--------|
 | 01 | GitHub, Markdown, Open Source und Open Data | [labs/01/](labs/01/) |
-| 02 | Command Line Interface | [labs/02/]() |
-| 03 | Version Control Software | |
 | 04 | Agentic Coding | [labs/04/](https://github.com/ashaikhh/data-integration-labs/tree/main/labs/04) |
+| 05 | Web Scraping | [labs/05/](https://github.com/ashaikhh/data-integration-labs/tree/main/labs/05) |
 | 08 | Data Science Packages | [labs/08/](https://github.com/ashaikhh/data-integration-labs/tree/main/labs/08)|
 
 ## Licence 
